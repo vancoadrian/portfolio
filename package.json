@@ -17,11 +17,11 @@
   "dependencies": {
     "@nuxt/icon": "^2.0.0",
     "@nuxt/image": "^2.1.0",
-    "@nuxt/ui": "^4.10.0",
+    "@nuxt/ui": "^4.13.3",
     "@nuxtjs/google-fonts": "^3.2.0",
-    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/sitemap": "^8.3.3",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.1",
     "vue": "^3.5.18",
     "vue-router": "^4.5.1"
   },
@@ -33,7 +33,10 @@
     "vue-tsc": "^3.3.9"
   },
   "overrides": {
-    "unhead": "^3.3.2",
-    "@unhead/vue": "^3.3.2"
+    "unhead": "^3.5.4",
+    "@unhead/vue": "^3.5.4",
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    }
   }
 }
